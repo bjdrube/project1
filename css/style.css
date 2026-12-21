@@ -32,3 +32,42 @@
 .reveal-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
 @media(hover:none){.route-card:hover,.hero-card:hover,.steps>div:hover,.trustbar>div:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal-ready .reveal{opacity:1;transform:none}}
+
+
+/* Scroll-story: the five-step vehicle sale journey */
+.journey{background:#101719;color:#f1f0eb;padding:112px 0 42px;overflow:hidden}
+.journey-intro{max-width:1200px}
+.journey-intro h2{font:500 clamp(48px,6.3vw,82px)/1.02 Manrope;letter-spacing:-.075em;margin:0;max-width:900px}
+.journey-intro h2 em{font:italic 400 1em Georgia;color:#d4bd91}
+.journey-lead{max-width:520px;color:#aab4b0;font-size:13px;line-height:1.9;margin:25px 0 0}
+.journey-layout{display:grid;grid-template-columns:.82fr 1.18fr;gap:11%;align-items:start;padding-top:72px;padding-bottom:48px}
+.journey-visual{position:sticky;top:35px;min-height:475px}
+.journey-visual-inner{position:relative;min-height:440px;padding:34px;background:linear-gradient(145deg,#202c2d,#131b1d);border:1px solid #3b4744;overflow:hidden}
+.journey-visual-inner:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #c8a96a24;border-radius:50%;right:-110px;top:80px;box-shadow:0 0 0 35px #c8a96a09,0 0 0 70px #c8a96a06}
+.journey-overline,.journey-counter{font-size:8px;letter-spacing:.2em;color:#cbb487}
+.journey-big-number{font:400 clamp(125px,17vw,205px)/1 Georgia;color:#e4d7bc;letter-spacing:-.1em;margin:65px 0 26px;position:relative;z-index:1;transition:opacity .25s ease,transform .35s ease}
+.journey-progress{height:2px;background:#52605b;position:relative;z-index:1}
+.journey-progress span{display:block;width:20%;height:100%;background:#c8a96a;transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.journey-visual-caption{display:flex;flex-direction:column;gap:10px;margin-top:22px;position:relative;z-index:1}
+.journey-active-title{font:500 19px Manrope;letter-spacing:-.04em}
+.journey-counter{color:#88958f}
+.journey-stamp{position:absolute;bottom:28px;right:30px;font:italic 11px/1.5 Georgia;letter-spacing:.18em;text-align:right;color:#c8a96a;opacity:.65}
+.journey-steps{position:relative}
+.journey-steps:before{content:"";position:absolute;left:22px;top:28px;bottom:35px;width:1px;background:#3c4945}
+.journey-step{position:relative;display:grid;grid-template-columns:46px 1fr 22px;gap:20px;padding:26px 0 35px;border-top:1px solid #34413d;opacity:.48;transform:translateX(0);transition:opacity .5s ease,transform .5s ease,border-color .5s ease}
+.journey-step:last-child{border-bottom:1px solid #34413d}
+.journey-step.is-active{opacity:1;transform:translateX(7px);border-color:#9c8459}
+.journey-step-number{width:45px;height:45px;border:1px solid #59645d;border-radius:50%;display:grid;place-items:center;background:#101719;color:#a9b0a9;font:italic 16px Georgia;position:relative;z-index:1;transition:background .35s ease,color .35s ease,border-color .35s ease}
+.journey-step.is-active .journey-step-number{background:#c8a96a;border-color:#c8a96a;color:#101719}
+.journey-tag{font-size:8px;letter-spacing:.17em;text-transform:uppercase;color:#c8a96a;margin:2px 0 11px}
+.journey-step h3{font:600 clamp(18px,2vw,24px) Manrope;letter-spacing:-.045em;margin:0 0 11px;color:#f2f0e9}
+.journey-step p:not(.journey-tag){font-size:11px;line-height:1.9;color:#aab4b0;margin:0;max-width:490px}
+.journey-step-mark{color:#c8a96a;font-size:15px;opacity:.7;padding-top:5px}
+.journey-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #34413d;padding-top:25px;padding-bottom:20px}
+.journey-foot>span{font-size:8px;letter-spacing:.16em;color:#82908a}
+.journey-foot a{font-size:10px;color:#e6e2d7;border-bottom:1px solid #756b56;padding-bottom:8px}
+.journey-foot a b{color:#c8a96a;margin-left:18px}
+.journey-demo{font-size:9px;line-height:1.7;color:#78857f;padding-top:12px;padding-bottom:15px}
+@media(max-width:850px){.journey-layout{grid-template-columns:.7fr 1.3fr;gap:6%}.journey-visual-inner{padding:25px;min-height:390px}.journey-visual{min-height:400px}.journey-big-number{font-size:145px;margin-top:70px}}
+@media(max-width:650px){.journey{padding:78px 0 30px}.journey-intro h2{font-size:clamp(43px,11vw,61px)}.journey-layout{display:flex;flex-direction:column;gap:30px;padding-top:42px;padding-bottom:30px}.journey-visual{position:relative;top:auto;width:100%;min-height:0}.journey-visual-inner{min-height:245px;padding:23px}.journey-big-number{font-size:112px;margin:27px 0 12px}.journey-visual-inner:after{width:210px;height:210px;right:-85px;top:35px}.journey-stamp{bottom:18px;right:20px;font-size:9px}.journey-step{grid-template-columns:39px 1fr 15px;gap:13px;padding:22px 0 27px}.journey-steps:before{left:19px}.journey-step-number{width:39px;height:39px}.journey-step.is-active{transform:translateX(3px)}.journey-foot{align-items:flex-start;gap:18px;flex-direction:column}.journey-foot>span{line-height:1.7}}
+@media(prefers-reduced-motion:reduce){.journey-big-number,.journey-progress span,.journey-step,.journey-step-number{transition:none!important}}
