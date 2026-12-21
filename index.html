@@ -1,70 +1,53 @@
 <!doctype html>
 <html lang="nl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101719">
-<title>Private Motor Club — Verkoop met aandacht</title>
-<meta name="description" content="Verkoop uw auto via een zorgvuldig geselecteerd netwerk van automotive specialisten. Particuliere verkoop en consignatie.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#17201f">
+<title>Private Motor Club — Kies uw omgeving</title>
+<meta name="description" content="Private Motor Club verbindt particuliere autobezitters met gespecialiseerde autobedrijven.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17201f;--gold:#c2a574;--paper:#f4f3ef}*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--paper);font-family:'DM Sans',sans-serif}.top{height:42px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20;color:#b9c1bb;font-size:9px;letter-spacing:.14em;text-transform:uppercase}.brand{height:90px;padding:0 7%;display:flex;align-items:center;gap:13px;font:700 11px 'DM Sans';letter-spacing:.15em}.monogram{width:36px;height:36px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:italic 24px Georgia}.brand i{font-style:normal;color:var(--gold);font-weight:400}.intro{text-align:center;padding:45px 20px 46px}.eyebrow{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 20px}.intro h1{font:500 clamp(40px,5.4vw,68px)/1.08 'DM Sans';letter-spacing:-.06em;margin:0}.intro h1 em{font:italic 400 1em Georgia;color:#d4bd91}.intro p:last-child{font-size:14px;line-height:1.8;color:#b6c0b9;max-width:510px;margin:20px auto 0}.choices{width:min(1120px,86%);margin:0 auto 80px;display:grid;grid-template-columns:1fr 1fr;gap:22px}.choice{position:relative;min-height:440px;overflow:hidden;color:white;text-decoration:none;background:#27312e;isolation:isolate}.choice img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:brightness(.62) saturate(.62);transition:transform .8s ease,filter .8s ease}.choice:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#101817 0%,#101817a8 40%,transparent 100%)}.choice:hover img{transform:scale(1.045);filter:brightness(.72) saturate(.75)}.choice-content{position:absolute;left:36px;right:36px;bottom:34px}.choice-number{font-size:9px;letter-spacing:.17em;color:#d4bd91}.choice h2{font:500 clamp(29px,3vw,39px) 'DM Sans';letter-spacing:-.045em;margin:15px 0 10px}.choice p{font-size:13px;line-height:1.7;color:#d0d6d0;max-width:390px;margin:0 0 24px}.link{display:inline-flex;align-items:center;gap:25px;padding-bottom:9px;border-bottom:1px solid #c2a574;font-size:11px;font-weight:600}.link b{color:var(--gold);font-size:17px;font-weight:400}.footer{border-top:1px solid #ffffff20;padding:23px 7%;display:flex;justify-content:space-between;color:#8f9b94;font-size:9px}.footer a{color:#d8dcd5;text-decoration:none}@media(max-width:650px){.top{padding:0 5%;font-size:8px}.brand{padding:0 5%;height:75px}.intro{padding:32px 22px}.intro h1{font-size:43px}.choices{width:90%;grid-template-columns:1fr;margin-bottom:48px;gap:14px}.choice{min-height:360px}.choice-content{left:25px;right:25px;bottom:25px}.footer{padding:20px 5%;gap:15px;flex-wrap:wrap}.footer span:last-child{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+
+/* Editorial premium entrance */
+:root{--gold:#c2a574;--paper:#f4f3ef}
+body{background:#17201f;font-family:'DM Sans',sans-serif}
+.brand{font-family:'DM Sans',sans-serif;letter-spacing:.16em}
+.intro h1{font-family:'Manrope',sans-serif;font-weight:500;letter-spacing:-.075em}
+.intro h1 em{font-family:'Instrument Serif',serif;font-style:italic;color:#d4bd91}
+.intro p:last-child{font-size:15px;max-width:560px;color:#c4cbc5}
+.choices{gap:18px;margin-bottom:92px}
+.choice{min-height:500px;background:#202b28;box-shadow:0 20px 55px #0002}
+.choice img{filter:brightness(.55) saturate(.55);transition:transform 1.15s cubic-bezier(.2,.7,.2,1),filter .7s ease}
+.choice:hover img{transform:scale(1.065);filter:brightness(.72) saturate(.75)}
+.choice:after{background:linear-gradient(0deg,#101817 0%,#101817b5 42%,#10181710 100%)}
+.choice-content{left:42px;right:42px;bottom:40px}
+.choice-number{letter-spacing:.22em}
+.choice h2{font:500 clamp(32px,3.2vw,44px)/1.1 'Manrope';letter-spacing:-.06em}
+.choice p{font-size:14px;line-height:1.75;color:#d8ddd7;max-width:420px}
+.link{font-size:12px;transition:gap .3s ease,color .3s ease}
+.link b{transition:transform .3s ease}
+.choice:hover .link{gap:34px;color:#e5d7ba}
+.choice:hover .link b{transform:translate(3px,-3px)}
+.intro{animation:riseIn .9s cubic-bezier(.2,.7,.2,1) both}
+.choices .choice{animation:riseIn .9s cubic-bezier(.2,.7,.2,1) both}
+.choices .choice:nth-child(2){animation-delay:.14s}
+@keyframes riseIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.footer{font-size:10px}
+@media(max-width:650px){.intro h1{font-size:clamp(39px,11vw,49px)}.choices{gap:14px;margin-bottom:55px}.choice{min-height:390px}.choice-content{left:25px;right:25px;bottom:26px}.choice h2{font-size:32px}.choice p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.intro,.choices .choice{animation:none!important;opacity:1;transform:none}.choice img{transition:none!important}}
+</style>
 </head>
 <body>
-<div class="topline"><span>Een zorgvuldig netwerk. Een persoonlijke aanpak.</span><span>Voor bijzondere voertuigen</span></div>
-<header class="header"><a class="wordmark" href="#home"><span class="monogram">P</span><span>PRIVATE MOTOR <i>CLUB</i></span></a><nav class="nav"><a href="#werkwijze">Werkwijze</a><a href="#netwerk">Ons netwerk</a><a href="#zakelijk">Voor partners</a><a class="nav-cta" href="#start">Verkoop uw auto <b>↗</b></a></nav><button class="menu" aria-label="Menu" aria-expanded="false">☰</button></header>
-<main id="home">
-<section class="hero">
-<div class="hero-image"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=90" alt="Luxe sportwagen op een rustige weg"></div><div class="hero-shade"></div>
-<div class="hero-content wrap"><p class="eyebrow"><span></span> Verkoop van bijzondere voertuigen</p><h1>Uw auto verdient<br>een <em>betere verkoop.</em></h1><p class="hero-text">Persoonlijke begeleiding en toegang tot een zorgvuldig geselecteerd netwerk van gespecialiseerde autobedrijven. Zonder eindeloos zelf zoeken.</p><a class="button gold" href="#start">Ontdek uw verkoopmogelijkheden <b>↗</b></a><div class="hero-caption"><span>01 / 03</span><span class="caption-line"></span><span>Discreet. Persoonlijk. Doordacht.</span></div></div>
-<div class="hero-card"><span class="card-kicker">ONS NETWERK</span><strong>De juiste koper.<br>Via de juiste specialist.</strong><p>Uw aanvraag wordt gekoppeld aan passende aangesloten partners in uw regio.</p><a href="#werkwijze">Zo werkt het <b>↗</b></a></div>
+<div class="top"><span>Een zorgvuldig netwerk. Een persoonlijke aanpak.</span><span>Private Motor Club</span></div>
+<header class="brand"><span class="monogram">P</span><span>PRIVATE MOTOR <i>CLUB</i></span></header>
+<main>
+<section class="intro"><p class="eyebrow">Welkom bij Private Motor Club</p><h1>Waar wilt u <em>naartoe?</em></h1><p>Kies uw omgeving om verder te gaan. We tonen u direct de informatie en mogelijkheden die aansluiten op uw rol.</p></section>
+<section class="choices" aria-label="Kies uw omgeving">
+<a class="choice" href="particulier.html"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85" alt="Premium sportwagen"><div class="choice-content"><span class="choice-number">01 / PARTICULIER</span><h2>Ik ben particulier</h2><p>U wilt uw auto verkopen en zoekt een betrouwbare, passende verkooproute met persoonlijke begeleiding.</p><span class="link">Bekijk de mogelijkheden <b>↗</b></span></div></a>
+<a class="choice" href="zakelijk.html"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1400&q=85" alt="Professionele automotive werkplaats"><div class="choice-content"><span class="choice-number">02 / ZAKELIJK</span><h2>Ik ben autobedrijf</h2><p>U bent op zoek naar kwalitatieve particuliere verkoopaanvragen en nieuwe kansen voor uw autobedrijf.</p><span class="link">Ontdek het partnernetwerk <b>↗</b></span></div></a>
 </section>
-<section class="trustbar"><div><strong>01</strong><span>Persoonlijke<br>begeleiding</span></div><div><strong>02</strong><span>Geselecteerde<br>verkooppartners</span></div><div><strong>03</strong><span>Regionale<br>matching</span></div><div><strong>04</strong><span>Focus op<br>kwaliteit</span></div></section>
-<section class="intro wrap"><div><p class="eyebrow dark">Een andere manier van verkopen</p><h2>Uw volgende stap<br>begint met <em>overzicht.</em></h2></div><div class="intro-copy"><p>Een bijzondere auto verkopen vraagt om meer dan een advertentie plaatsen. De juiste presentatie, de juiste markt en een specialist die weet wat uw voertuig waard is, maken het verschil.</p><p>Wij brengen uw verkoopwens samen met bedrijven uit ons netwerk die passen bij uw voertuig en uw regio.</p></div></section>
-<section class="routes" id="start"><div class="wrap"><div class="section-title"><p class="eyebrow dark">Kies wat bij u past</p><h2>Twee routes.<br><em>Één goed vertrekpunt.</em></h2></div><div class="route-grid">
-<article class="route-card"><div class="route-img"><img src="https://images.unsplash.com/photo-1614200187524-dc4b892acca5?auto=format&fit=crop&w=1100&q=85" alt="Premium auto in showroom"><span>01 / DIRECTE VERKOOP</span></div><div class="route-body"><h3>Ik wil mijn auto verkopen</h3><p>U wilt uw auto verkopen en zoekt een passende partij die de mogelijkheden met u bespreekt.</p><ul><li>Vrijblijvende verkoopaanvraag</li><li>Matching met bedrijven in uw omgeving</li><li>Persoonlijk contact over het vervolg</li></ul><button class="outline-button" data-route="direct">Start particuliere aanvraag <b>↗</b></button></div></article>
-<article class="route-card"><div class="route-img"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1100&q=85" alt="Luxe auto op locatie"><span>02 / CONSIGNATIEVERKOOP</span></div><div class="route-body"><h3>Verkoop via consignatie</h3><p>U wilt uw voertuig laten verkopen door een specialist, met afspraken over presentatie en verkoop vooraf.</p><ul><li>Verkoop via een aangesloten specialist</li><li>Afstemming over voorwaarden</li><li>Een passende partner in de regio</li></ul><button class="outline-button" data-route="consignatie">Ontdek consignatie <b>↗</b></button></div></article>
-</div></div></section>
-<section class="journey" id="werkwijze">
-  <div class="journey-intro wrap">
-    <p class="eyebrow">Van eerste klik tot uitbetaling</p>
-    <h2>U meldt aan.<br><em>Wij brengen het in beweging.</em></h2>
-    <p class="journey-lead">Geen advertentie plaatsen, geen tientallen berichten beantwoorden en niet zelf onderhandelen. U zet de eerste stap; een passende specialist begeleidt het vervolg.</p>
-  </div>
-  <div class="journey-layout wrap">
-    <aside class="journey-visual" aria-label="Voortgang van het verkooptraject">
-      <div class="journey-visual-inner">
-        <span class="journey-overline">UW VERKOOPTRAJECT</span>
-        <div class="journey-big-number" aria-hidden="true">01</div>
-        <div class="journey-progress"><span></span></div>
-        <div class="journey-visual-caption"><strong class="journey-active-title">Meld uw voertuig aan</strong><span class="journey-counter">STAP 1 VAN 5</span></div>
-        <div class="journey-stamp">PRIVATE<br>MOTOR CLUB</div>
-      </div>
-    </aside>
-    <div class="journey-steps">
-      <article class="journey-step is-active" data-step="01" data-title="Meld uw voertuig aan">
-        <span class="journey-step-number">01</span><div><p class="journey-tag">U zet de eerste stap</p><h3>Meld uw voertuig aan</h3><p>Laat uw gegevens achter, vertel ons iets over uw auto en geef aan wat uw verkoopwens is. Dat kan eenvoudig via het formulier op de website.</p></div><span class="journey-step-mark">↗</span>
-      </article>
-      <article class="journey-step" data-step="02" data-title="De beste match in uw buurt">
-        <span class="journey-step-number">02</span><div><p class="journey-tag">Slimme regionale matching</p><h3>De beste match in uw buurt</h3><p>Uw aanvraag wordt gekoppeld aan het autobedrijf dat het beste past bij uw voertuig, uw wensen en uw regio.</p></div><span class="journey-step-mark">↗</span>
-      </article>
-      <article class="journey-step" data-step="03" data-title="Persoonlijk contact">
-        <span class="journey-step-number">03</span><div><p class="journey-tag">Geen anonieme marktplaats</p><h3>Het autobedrijf neemt contact op</h3><p>Een passende specialist bespreekt uw auto, de mogelijkheden en de vervolgstappen rechtstreeks met u.</p></div><span class="journey-step-mark">↗</span>
-      </article>
-      <article class="journey-step" data-step="04" data-title="Inkoop of consignatie">
-        <span class="journey-step-number">04</span><div><p class="journey-tag">De verkooproute die bij u past</p><h3>Inkoop of consignatieverkoop</h3><p>Kies samen met het autobedrijf voor directe inkoop of verkoop via consignatie. De voorwaarden en verwachte opbrengst worden vooraf besproken.</p></div><span class="journey-step-mark">↗</span>
-      </article>
-      <article class="journey-step" data-step="05" data-title="Een nette uitbetaling">
-        <span class="journey-step-number">05</span><div><p class="journey-tag">Een zorgeloze afronding</p><h3>Een nette uitbetaling</h3><p>U ontvangt de afgesproken opbrengst volgens de gemaakte afspraken. Met een marktconforme prijs en de juiste verkooproute kan de opbrengst aantrekkelijker zijn dan bij directe particuliere verkoop — zonder onnodige rompslomp.</p></div><span class="journey-step-mark">✓</span>
-      </article>
-    </div>
-  </div>
-  <div class="journey-foot wrap"><span>MEER GEMAK. EEN PASSENDE SPECIALIST. EEN HELDER TRAJECT.</span><a href="#start">Start uw aanvraag <b>↗</b></a></div>
-  <p class="journey-demo wrap">Let op: de website is momenteel een demonstratie. Automatische matching, contact met autobedrijven en uitbetalingen worden pas actief nadat de achterliggende systemen en partnerafspraken zijn ingericht. De uiteindelijke verkoopprijs is afhankelijk van voertuig, staat en marktvraag.</p>
-</section>
-<section class="network" id="netwerk"><div class="network-photo"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1600&q=85" alt="Professionele automotive werkplaats"></div><div class="network-copy"><p class="eyebrow">Het netwerk maakt het verschil</p><h2>Niet zomaar<br>een autobedrijf.<br><em>De juiste match.</em></h2><p>We bouwen aan een netwerk van professionele autobedrijven en specialisten. Niet alleen dichtbij, maar vooral passend bij het voertuig en de verkoopwens.</p><a href="#zakelijk" class="light-link">Word netwerkpartner <b>↗</b></a></div></section>
-<section class="partners wrap" id="zakelijk"><div><p class="eyebrow dark">Voor autobedrijven</p><h2>Meer passende<br>voertuigen. <em>Minder zoeken.</em></h2></div><div><p>Sluit aan op een netwerk dat particuliere verkoopaanvragen en consignatieverzoeken regionaal verdeelt. Ontvang aanvragen die aansluiten op uw specialisme en werkgebied.</p><a class="button dark-button" href="mailto partners@example.com">Interesse als partner? <b>↗</b></a></div></section>
-<section class="final-cta"><p class="eyebrow">Uw voertuig. Uw voorwaarden.</p><h2>Benieuwd wat de<br>mogelijkheden zijn?</h2><a href="#start" class="button gold">Start uw aanvraag <b>↗</b></a></section>
 </main>
-<footer class="footer"><a class="wordmark" href="#home"><span class="monogram">P</span><span>PRIVATE MOTOR <i>CLUB</i></span></a><span>Een concept voor premium voertuigverkoop.</span><span>© 2026</span></footer>
-<div class="modal" id="leadModal" aria-hidden="true"><div class="modal-panel"><button class="modal-close" aria-label="Sluiten">×</button><p class="eyebrow dark">Vrijblijvende aanvraag</p><h2 id="modalTitle">Vertel ons over uw auto</h2><p class="modal-intro">Vul uw gegevens in. In deze demo wordt de aanvraag nog niet verzonden of aan autobedrijven aangeboden.</p><form id="leadForm"><input type="hidden" name="route" id="routeValue"><label>Kenteken<input name="kenteken" placeholder="Bijv. XX-123-X" required></label><div class="form-row"><label>Merk en model<input name="model" placeholder="Bijv. Porsche 911"></label><label>Bouwjaar<input name="bouwjaar" type="number" placeholder="2021"></label></div><div class="form-row"><label>Kilometerstand<input name="kilometerstand" type="number" placeholder="45000"></label><label>Postcode<input name="postcode" placeholder="1234 AB" required></label></div><label>Uw naam<input name="naam" placeholder="Voor- en achternaam" required></label><label>E-mailadres<input name="email" type="email" placeholder="naam@email.nl" required></label><label>Toelichting<textarea name="toelichting" rows="3" placeholder="Vertel iets over uw voertuig en wensen"></textarea></label><label class="consent"><input type="checkbox" required> Ik geef toestemming om contact met mij op te nemen over deze aanvraag.</label><button class="button gold submit" type="submit">Bekijk aanvraag <b>↗</b></button><p class="demo-note" id="demoNote">Demo: gegevens blijven in deze browser en worden niet opgeslagen.</p></form></div></div>
-<script src="js/script.js"></script>
+<footer class="footer"><a href="index.html">PRIVATE MOTOR CLUB</a><span>Discreet. Persoonlijk. Doordacht.</span><span>© 2026</span></footer>
 </body></html>
