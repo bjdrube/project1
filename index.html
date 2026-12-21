@@ -5,10 +5,38 @@
 <title>Private Motor Club — Kies uw omgeving</title>
 <meta name="description" content="Private Motor Club verbindt particuliere autobezitters met gespecialiseerde autobedrijven.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#17201f;--gold:#c2a574;--paper:#f4f3ef}*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--paper);font-family:'DM Sans',sans-serif}.top{height:42px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20;color:#b9c1bb;font-size:9px;letter-spacing:.14em;text-transform:uppercase}.brand{height:90px;padding:0 7%;display:flex;align-items:center;gap:13px;font:700 11px 'DM Sans';letter-spacing:.15em}.monogram{width:36px;height:36px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:italic 24px Georgia}.brand i{font-style:normal;color:var(--gold);font-weight:400}.intro{text-align:center;padding:45px 20px 46px}.eyebrow{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 20px}.intro h1{font:500 clamp(40px,5.4vw,68px)/1.08 'DM Sans';letter-spacing:-.06em;margin:0}.intro h1 em{font:italic 400 1em Georgia;color:#d4bd91}.intro p:last-child{font-size:14px;line-height:1.8;color:#b6c0b9;max-width:510px;margin:20px auto 0}.choices{width:min(1120px,86%);margin:0 auto 80px;display:grid;grid-template-columns:1fr 1fr;gap:22px}.choice{position:relative;min-height:440px;overflow:hidden;color:white;text-decoration:none;background:#27312e;isolation:isolate}.choice img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:brightness(.62) saturate(.62);transition:transform .8s ease,filter .8s ease}.choice:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#101817 0%,#101817a8 40%,transparent 100%)}.choice:hover img{transform:scale(1.045);filter:brightness(.72) saturate(.75)}.choice-content{position:absolute;left:36px;right:36px;bottom:34px}.choice-number{font-size:9px;letter-spacing:.17em;color:#d4bd91}.choice h2{font:500 clamp(29px,3vw,39px) 'DM Sans';letter-spacing:-.045em;margin:15px 0 10px}.choice p{font-size:13px;line-height:1.7;color:#d0d6d0;max-width:390px;margin:0 0 24px}.link{display:inline-flex;align-items:center;gap:25px;padding-bottom:9px;border-bottom:1px solid #c2a574;font-size:11px;font-weight:600}.link b{color:var(--gold);font-size:17px;font-weight:400}.footer{border-top:1px solid #ffffff20;padding:23px 7%;display:flex;justify-content:space-between;color:#8f9b94;font-size:9px}.footer a{color:#d8dcd5;text-decoration:none}@media(max-width:650px){.top{padding:0 5%;font-size:8px}.brand{padding:0 5%;height:75px}.intro{padding:32px 22px}.intro h1{font-size:43px}.choices{width:90%;grid-template-columns:1fr;margin-bottom:48px;gap:14px}.choice{min-height:360px}.choice-content{left:25px;right:25px;bottom:25px}.footer{padding:20px 5%;gap:15px;flex-wrap:wrap}.footer span:last-child{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+
+/* Editorial premium entrance */
+:root{--gold:#c2a574;--paper:#f4f3ef}
+body{background:#17201f;font-family:'DM Sans',sans-serif}
+.brand{font-family:'DM Sans',sans-serif;letter-spacing:.16em}
+.intro h1{font-family:'Manrope',sans-serif;font-weight:500;letter-spacing:-.075em}
+.intro h1 em{font-family:'Instrument Serif',serif;font-style:italic;color:#d4bd91}
+.intro p:last-child{font-size:15px;max-width:560px;color:#c4cbc5}
+.choices{gap:18px;margin-bottom:92px}
+.choice{min-height:500px;background:#202b28;box-shadow:0 20px 55px #0002}
+.choice img{filter:brightness(.55) saturate(.55);transition:transform 1.15s cubic-bezier(.2,.7,.2,1),filter .7s ease}
+.choice:hover img{transform:scale(1.065);filter:brightness(.72) saturate(.75)}
+.choice:after{background:linear-gradient(0deg,#101817 0%,#101817b5 42%,#10181710 100%)}
+.choice-content{left:42px;right:42px;bottom:40px}
+.choice-number{letter-spacing:.22em}
+.choice h2{font:500 clamp(32px,3.2vw,44px)/1.1 'Manrope';letter-spacing:-.06em}
+.choice p{font-size:14px;line-height:1.75;color:#d8ddd7;max-width:420px}
+.link{font-size:12px;transition:gap .3s ease,color .3s ease}
+.link b{transition:transform .3s ease}
+.choice:hover .link{gap:34px;color:#e5d7ba}
+.choice:hover .link b{transform:translate(3px,-3px)}
+.intro{animation:riseIn .9s cubic-bezier(.2,.7,.2,1) both}
+.choices .choice{animation:riseIn .9s cubic-bezier(.2,.7,.2,1) both}
+.choices .choice:nth-child(2){animation-delay:.14s}
+@keyframes riseIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.footer{font-size:10px}
+@media(max-width:650px){.intro h1{font-size:clamp(39px,11vw,49px)}.choices{gap:14px;margin-bottom:55px}.choice{min-height:390px}.choice-content{left:25px;right:25px;bottom:26px}.choice h2{font-size:32px}.choice p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.intro,.choices .choice{animation:none!important;opacity:1;transform:none}.choice img{transition:none!important}}
 </style>
 </head>
 <body>
