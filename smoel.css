@@ -1,0 +1,71 @@
+@font-face{font-family:DrubWide;src:url(assets/fonts/archivo-condensed.woff2) format('woff2');font-weight:900;font-display:swap}
+body{margin:0;background:#fff1cd}
+.smoel{--ink:#100f0c;--paper:#fff1cd;--red:#e71908;--edge:1.75vw;box-sizing:border-box;background:var(--paper);color:var(--ink);font:700 clamp(16px,1.66vw,34px)/1.02 Arial,Helvetica,sans-serif;letter-spacing:-.05em;min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:1.2vw var(--edge) 1.65vw;overflow:hidden;overflow:clip}
+.smoel *{box-sizing:border-box}
+.smoel a,.smoel button{font:inherit;letter-spacing:inherit;background:none;border:0;padding:0;text-decoration:none;color:inherit;cursor:pointer}
+.smoel :focus-visible{outline:3px solid currentColor;outline-offset:5px}
+.smoel header,.smoel nav,.smoel footer,.smoel .bar{display:flex;align-items:baseline;gap:0}
+.smoel header{justify-content:space-between;align-items:flex-start;z-index:4}
+.smoel .brand{font:900 5.85vw/.79 DrubWide,Impact,sans-serif;letter-spacing:-.05em;transform:scaleX(.9);transform-origin:left}
+.smoel sup{font:700 .5em/.8 Arial;vertical-align:top}
+.smoel nav>*+*{margin-left:2.5vw}
+.smoel footer span{margin-left:2.6vw}
+.smoel nav{padding-top:.25em}
+.smoel .menu{display:none}
+.smoel .print{position:relative;margin:2.2vw -.7vw 1.5vw;min-height:38vw;isolation:isolate}
+.smoel .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.smoel h1{margin:0;color:var(--red)}
+.smoel .topline,.smoel .lower{position:absolute;display:flex;inset:0 auto auto 0;width:75.6%;height:52.8%;justify-content:space-between}
+.smoel .lower{top:auto;bottom:0;height:46%;width:95.7%}
+.smoel .word{display:block;width:100%;height:100%;overflow:visible}
+.smoel .topline .word:first-child{width:49%}
+.smoel .topline .word:last-child{width:49%}
+.smoel .portrait,.smoel .tuft{position:absolute;right:0;top:-9%;width:59%;height:72%;pointer-events:none;transform-origin:75% 62%;transform:translate(var(--dx,0),var(--dy,0)) rotate(var(--angle,0deg));transition:transform 1.15s cubic-bezier(.16,.76,.22,1)}
+.smoel .portrait{z-index:-1;mix-blend-mode:multiply}
+.smoel .portrait img{width:100%;height:100%;display:block}
+.smoel .tuft{background:url(assets/wind.webp) center /100% 100% no-repeat;clip-path:polygon(0 21%,34% 26%,55% 22%,48% 32%,12% 39%,4% 55%,43% 46%,59% 41%,41% 55%,10% 62%);-webkit-mask-image:linear-gradient(90deg,black 5%,transparent 55%);mask-image:linear-gradient(90deg,black 5%,transparent 55%);opacity:.78}
+.smoel footer{align-items:center;gap:0}
+.smoel footer p{margin:0 auto 0 0}
+.smoel footer button{font-size:1.22em;letter-spacing:-.058em;border-bottom:.08em solid;padding-bottom:.06em}
+.smoel a,.smoel button{transition:color .18s}
+@media(hover:hover){.smoel a:hover,.smoel button:hover{color:#c71e0d}}
+.smoel dialog{width:min(580px,100%);height:100%;max-height:100vh;max-height:100dvh;max-width:none;margin:0 0 0 auto;padding:clamp(22px,3vw,48px);background:var(--paper);border:none;color:inherit;font:600 19px/1.26 Arial;letter-spacing:-.034em;overscroll-behavior:contain}
+.smoel dialog::backdrop{background:#18090166}
+.smoel .bar{justify-content:space-between;margin-bottom:10vh}
+.smoel .sheet{display:grid;grid-gap:22px}
+.smoel .sheet h2,.smoel .sheet h3,.smoel .sheet p{margin:0}
+.smoel h2{font:900 clamp(48px,6vw,84px)/.93 DrubWide,sans-serif;letter-spacing:-.042em;color:var(--red)}
+.smoel .sheet p{font-weight:400}
+.smoel .sheet a,.smoel .sheet button{width:fit-content;text-decoration:underline;text-underline-offset:.18em}
+.smoel .sheet small{font-size:15px;letter-spacing:-.02em;font-weight:400}
+.smoel form,.smoel label{display:grid;grid-gap:18px}
+.smoel label{font-size:16px;gap:6px}
+.smoel input,.smoel textarea{font:400 18px Arial;resize:vertical;border:1px solid;padding:11px;background:transparent;width:100%;color:inherit}
+.smoel button.primary{background:var(--ink);color:var(--paper);padding:16px;text-decoration:none}
+.smoel .sheet[data-view=menu]>*{font-size:36px;letter-spacing:-.055em}
+@media(prefers-reduced-motion:no-preference){
+ .smoel dialog[open]{animation:panel-in .32s cubic-bezier(.18,.8,.2,1)}
+ @keyframes panel-in{from{transform:translateX(100%)}}
+}
+@media(max-aspect-ratio:1/1),(max-width:680px) and (orientation:portrait){
+ .smoel{padding:4vw 4vw max(5vw,env(safe-area-inset-bottom));font-size:clamp(15px,3.8vw,22px)}
+ .smoel .brand{font-size:12vw}
+ .smoel nav{display:none}
+ .smoel .menu{display:block;padding:6px 0 12px 12px}
+ .smoel .print{margin:8vw -1vw 6vw;min-height:104vw}
+ .smoel .topline{width:100%;height:69%;display:block}
+ .smoel .topline .word:first-child{width:53%;height:48%}
+ .smoel .topline .word:last-child{position:absolute;bottom:0;width:84%;height:47%}
+ .smoel .lower{height:29%;width:100%}
+ .smoel .portrait,.smoel .tuft{top:-5%;width:91%;right:-2%;height:46%}
+ .smoel footer{display:grid;grid-template-columns:1fr auto;grid-gap:4.2vw 2px}
+ .smoel footer button{grid-row:1;grid-column:span 2;justify-self:start;font-size:7vw}
+ .smoel footer span{align-self:end;margin-left:0}
+}
+@media(max-height:500px) and (orientation:landscape){.smoel .print{min-height:33vw}.smoel footer{font-size:1.9vw}}
+@media(prefers-reduced-motion:reduce){.smoel *{transition:none!important}}
+.smoel .arrow{display:inline-block;width:.82em;height:.82em;vertical-align:-.025em}
+.smoel .sheet h2{overflow-wrap:anywhere}
+.smoel .sheet form{min-width:0}
+.smoel .sheet{grid-template-columns:minmax(0,1fr)}
+
