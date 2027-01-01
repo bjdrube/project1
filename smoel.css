@@ -23,7 +23,7 @@ body{margin:0;background:#fff1cd}
 .smoel .portrait,.smoel .tuft{position:absolute;right:0;top:-9%;width:59%;height:72%;pointer-events:none;transform-origin:75% 62%;transform:translate(var(--dx,0),var(--dy,0)) rotate(var(--angle,0deg));transition:transform 1.15s cubic-bezier(.16,.76,.22,1)}
 .smoel .portrait{z-index:-1;mix-blend-mode:multiply}
 .smoel .portrait img{width:100%;height:100%;display:block}
-.smoel .tuft{background:url(assets/wind.webp) center /100% 100% no-repeat;clip-path:polygon(0 21%,34% 26%,55% 22%,48% 32%,12% 39%,4% 55%,43% 46%,59% 41%,41% 55%,10% 62%);-webkit-mask-image:linear-gradient(90deg,black 5%,transparent 55%);mask-image:linear-gradient(90deg,black 5%,transparent 55%);opacity:.78}
+.smoel .tuft{z-index:1;overflow:visible}
 .smoel footer{align-items:center;gap:0}
 .smoel footer p{margin:0 auto 0 0}
 .smoel footer button{font-size:1.22em;letter-spacing:-.058em;border-bottom:.08em solid;padding-bottom:.06em}
