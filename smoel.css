@@ -69,3 +69,7 @@ body{margin:0;background:#fff1cd}
 .smoel .sheet form{min-width:0}
 .smoel .sheet{grid-template-columns:minmax(0,1fr)}
 
+
+/* Eye bounds in the 1536 × 1024 portrait. */
+.smoel .dog-eye{filter:blur(.55px);position:absolute;left:57.03125%;top:19.53125%;width:24.739583%;height:19.921875%;pointer-events:none}
+
