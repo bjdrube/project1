@@ -4,6 +4,36 @@
   const sheet = dialog.querySelector('.sheet');
   const print = root.querySelector('.print');
   const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+  // Only the two eyelid curves move. The iris stays fixed in the portrait.
+  const aperture = root.querySelector('#dog-lids path');
+  const lid = root.querySelector('.eyelid');
+  let nextWink, frame;
+  function eye(open) {
+    const upper = 'M185 111 Q250 ' + (79 - 26 * open) + ' 296 108';
+    aperture.setAttribute('d', upper + ' Q250 ' + (79 + 47 * open) + ' 185 111Z');
+    lid.setAttribute('d', upper);
+    lid.style.opacity = open;
+  }
+  function wink() {
+    const start = performance.now();
+    const ease = t => t * t * (3 - 2 * t);
+    function paint(now) {
+      const ms = Math.max(0, now - start);
+      eye(ms < 115 ? 1 - ease(ms / 115) : ms < 225 ? 0 : ease(Math.min(1, (ms - 225) / 245)));
+      if (ms < 470) frame = requestAnimationFrame(paint);
+      else nextWink = setTimeout(wink, 10000 + Math.random() * 4500);
+    }
+    frame = requestAnimationFrame(paint);
+  }
+  function resetEye() {
+    clearTimeout(nextWink);
+    cancelAnimationFrame(frame);
+    eye(1);
+    if (motion.matches && !document.hidden) nextWink = setTimeout(wink, 2450);
+  }
+  document.addEventListener('visibilitychange', resetEye);
+  motion.addListener(resetEye);
+  resetEye();
   const draft = {};
   function show(view) {
     sheet.textContent = '';
@@ -41,3 +71,4 @@
   });
   print.addEventListener('pointerleave',()=>drift(0,0));
 })();
+
