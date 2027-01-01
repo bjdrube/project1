@@ -2,230 +2,40 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#e9e7df">
-<meta name="description" content="DRUB® — onafhankelijk bureau voor webdesign en digitale vormgeving. Ontwerpstudies uit Katwijk aan Zee.">
-<title>DRUB® — Bureau voor digitale vormgeving</title>
-<link rel="preload" href="assets/fonts/archivo-condensed.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/plex-mono.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face{font-family:ArchivoStudio;src:url('assets/fonts/archivo-condensed.woff2') format('woff2');font-weight:900;font-display:swap}
-@font-face{font-family:Plex;src:url('assets/fonts/plex-mono.woff2') format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:BodoniStudio;src:url('assets/fonts/bodoni-moda.ttf') format('truetype');font-weight:400;font-display:swap}
-:root{--surface:#e9e7df;--ink:#1e211c;--secondary:#5d5e53;--rule:#b6b6aa;--edge:clamp(22px,3.8vw,64px);--mono:Plex,"Courier New",monospace;--display:ArchivoStudio,"Arial Narrow",Impact,sans-serif;--ease:cubic-bezier(.22,.8,.18,1)}
-*{box-sizing:border-box}html{min-height:100%;scrollbar-color:#9c9b8e var(--surface)}body{margin:0;min-height:100%;background:var(--surface);color:var(--ink);font:13px/1.5 var(--mono);transition:background .65s var(--ease);-webkit-font-smoothing:antialiased}button,a{color:inherit}button{font:inherit;border:0;background:transparent;cursor:pointer}a{text-decoration:none}button:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offset:5px}button::-moz-focus-inner{border:0}img{display:block;width:100%;height:100%;object-fit:cover}figure,h1,h2,p{margin:0}img,.print{-webkit-user-drag:none;user-select:none}.skip{position:fixed;left:var(--edge);top:-80px;z-index:50;padding:12px;background:var(--ink);color:var(--surface)}.skip:focus{top:12px}.workspace{min-height:100svh;display:grid;grid-template-columns:clamp(190px,22vw,330px) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;column-gap:clamp(18px,3.5vw,58px);padding:25px var(--edge) 20px;max-width:1800px;margin:auto}
-.masthead{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:start;padding-bottom:15px;position:relative;z-index:12}.brand-heading{justify-self:start;line-height:1}.brand{justify-self:start;display:flex;align-items:flex-start;line-height:.75;letter-spacing:-.043em;font-size:clamp(68px,8.35vw,138px);font-family:var(--display);font-weight:900;white-space:nowrap;margin-left:-.025em}.brand sup{font:13px/1 var(--mono);letter-spacing:0;margin:3px 0 0 5px}.masthead-note{justify-self:end;text-align:right;font-size:11px;line-height:1.55}.masthead-note span{display:block;color:var(--secondary)}
-.register{align-self:center;z-index:10;min-width:0;padding:16px 0 24px}.register-intro{font-size:12px;color:var(--secondary);margin-bottom:20px;line-height:1.55}.register-intro strong{font-weight:400;color:var(--ink)}.register-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--rule)}.register-list li{border-bottom:1px solid var(--rule)}.index-button{width:100%;min-height:49px;display:grid;grid-template-columns:30px 1fr 16px;align-items:baseline;gap:7px;text-align:left;padding:13px 0;transition:opacity .2s;color:var(--secondary)}.index-button .n{font-size:10px;font-variant-numeric:tabular-nums}.index-button .name{font:400 18px/1.1 Arial,Helvetica,sans-serif;letter-spacing:-.035em;color:var(--ink)}.index-button .indicator{text-align:right;font-size:14px;opacity:0;transform:translateX(-4px);transition:opacity .25s,transform .25s}.index-button[aria-current=true] .name{font-weight:700}.index-button[aria-current=true] .indicator,.index-button:hover .indicator{opacity:1;transform:translateX(0)}.index-button:hover .name{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}.workshop-links{display:flex;gap:20px;align-items:center;margin-top:27px;font-size:11px}.workshop-links button{padding:0 0 3px;border-bottom:1px solid currentColor}.workshop-links button:hover{border-bottom-color:transparent}.workshop-links .contact-link{margin-left:auto}
-.stage{grid-column:2;grid-row:2;position:relative;align-self:stretch;min-height:clamp(400px,63vh,760px);isolation:isolate;touch-action:pan-y;overflow:visible}.planes{position:absolute;inset:0;perspective:1500px;display:grid;align-items:center;justify-items:center;--shift:clamp(20px,3.2vw,55px)}.print{position:absolute;display:block;padding:0;text-align:left;width:82%;max-width:960px;aspect-ratio:1.39;top:50%;left:45%;background:#c9c7bc;color:var(--ink);box-shadow:0 1px 2px #12151224,0 13px 23px -17px #1215123d;transform-origin:center;transform:translate(-50%,-50%) translate(var(--move-x,0px),var(--move-y,0px)) rotate(var(--angle,0deg)) scale(var(--scale,1));transition:transform .75s var(--ease),box-shadow .3s,opacity .45s;container-type:inline-size;overflow:hidden;will-change:transform;z-index:var(--order,1)}.print[data-depth="0"]{--scale:1;--order:6;box-shadow:0 2px 6px #161a1830,0 22px 40px -17px #161a1840}.print[data-depth="1"]{--move-x:calc(var(--shift)*1.13);--move-y:calc(var(--shift)*-.7);--angle:4.5deg;--scale:.95;--order:5}.print[data-depth="2"]{--move-x:calc(var(--shift)*1.82);--move-y:calc(var(--shift)*-1.08);--angle:8.5deg;--scale:.91;--order:4}.print[data-depth="3"]{--move-x:calc(var(--shift)*2.12);--move-y:calc(var(--shift)*-1.3);--angle:11deg;--scale:.86;--order:3;opacity:.82}.print[data-depth="4"]{--move-x:calc(var(--shift)*2.38);--move-y:calc(var(--shift)*-1.5);--angle:13deg;--scale:.81;--order:2;opacity:.65}.print[data-depth="0"]:hover{--move-y:-5px;box-shadow:0 3px 10px #161a1834,0 24px 44px -12px #161a1850}.print.is-leaving{transition:transform .56s cubic-bezier(.6,.05,.35,1),opacity .5s;transform:translate(-50%,-50%) translate(-35%,10%) rotate(-12deg) scale(.91);opacity:0;pointer-events:none;z-index:7}.artwork{position:absolute;inset:0;display:block;overflow:hidden;container-type:inline-size}.artwork img{pointer-events:none}.label{position:absolute;font-family:var(--mono);font-size:1.45cqw;line-height:1.45;letter-spacing:.015em;font-weight:400}.block-title{position:absolute;font-family:var(--display);font-size:25cqw;font-weight:900;line-height:.77;letter-spacing:-.035em;white-space:nowrap}.artwork .photo{position:absolute;overflow:hidden;display:block}.artwork .photo img{width:100%;height:100%}.ruler{position:absolute;height:1px;background:currentColor;opacity:.75}.artwork .fine{font:1.55cqw/1.45 var(--mono);position:absolute}
-.getij{background:#e8f278;color:#182622}.getij .photo{top:3.3%;bottom:3.3%;left:32%;right:3.3%;background:#315c60}.getij .photo img{object-position:49% 53%}.getij .block-title{left:2.5%;bottom:4.2%;font-size:25.2cqw;writing-mode:vertical-rl;transform:rotate(180deg);line-height:.8;letter-spacing:-.04em}.getij .label{top:4.6%;left:4%;right:69%;font-size:1.6cqw}.getij .fine{bottom:6%;right:6%;color:#f2f7b5;text-align:right;background:#122d2d;padding:1.5% 2.2%}.getij .photo:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #0001}
-.kader{background:#c8cab9;color:#20251f}.kader .photo{top:0;right:0;width:64%;height:100%;background:#8c8f84}.kader .photo img{object-position:49% 50%}.kader .block-title{top:9%;left:3.6%;font-size:13.2cqw;line-height:.79;letter-spacing:-.04em}.kader .label{left:4.1%;bottom:5%;width:30%;font-size:2cqw;line-height:1.35}.kader .ruler{left:4.1%;bottom:22%;width:27%}.kader .fine{left:4.1%;top:43%;width:26%}
-.vorm{background:#3e0c10;color:#fbe7c9}.vorm .photo{inset:0}.vorm .photo img{object-position:50% 40%;filter:saturate(.88)}.vorm:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#15040929 0%,transparent 45%,#20090b35);pointer-events:none}.vorm .block-title{bottom:7%;left:3%;z-index:2;font-size:29cqw;letter-spacing:-.06em}.vorm .label{z-index:2;top:5%;left:4%;right:4%;display:flex;justify-content:space-between;font-size:1.7cqw}.vorm .fine{z-index:2;bottom:7%;right:5%;text-align:right;font-size:1.65cqw}
-.mono{background:#ecece4;color:#141511}.mono .photo{inset:3.5% 41% 3.5% 3.5%;background:#161616}.mono .photo img{object-position:53% 34%;filter:grayscale(1)}.mono .block-title{right:4%;top:5%;font-family:BodoniStudio,Georgia,serif;font-weight:400;font-size:12cqw;line-height:.88;letter-spacing:-.082em}.mono .ruler{left:63%;right:4%;top:45%}.mono .fine{left:63%;top:49%;right:4%;font-size:1.8cqw}.mono .label{left:63%;bottom:6%;right:4%;font-size:1.65cqw}
-.prisma{background:#1742ff;color:#e3e7ed}.prisma .photo{inset:0 0 26% 0;background:#27466f}.prisma .photo img{object-position:50% 48%}.prisma .block-title{bottom:3.7%;left:3.5%;font-size:19.3cqw;letter-spacing:-.044em}.prisma .label{right:4%;bottom:6%;text-align:right;font-size:1.7cqw}.prisma .fine{top:4%;left:4%;padding:1.2% 2%;background:#1742ff;color:#fff}
-.stage-hint{position:absolute;right:0;top:50%;writing-mode:vertical-rl;transform:translateY(-50%);font-size:10px;letter-spacing:.025em;color:var(--secondary);z-index:9;pointer-events:none}
-.foot{grid-column:1/-1;display:grid;grid-template-columns:clamp(190px,22vw,330px) minmax(0,1fr);gap:clamp(18px,3.5vw,58px);align-items:end;border-top:1px solid var(--rule);padding-top:13px;font-size:11px;z-index:10}.legal{font-size:10px;color:var(--secondary)}.foot-inner{display:flex;justify-content:space-between;align-items:center;gap:22px;min-width:0}.project-caption{color:var(--ink);display:flex;align-items:baseline;gap:10px;min-width:0}.project-caption strong{font-size:12px;font-weight:400;white-space:nowrap}.project-caption span{color:var(--secondary)}.open-link{padding:8px 0 5px;white-space:nowrap;border-bottom:1px solid;transition:opacity .2s}.open-link:hover{opacity:.55}.arrow-controls{display:flex;align-items:center;gap:13px;flex-shrink:0}.direction{font:23px/1 Arial,sans-serif;padding:5px 8px;min-width:38px;min-height:38px;transition:background .2s}.direction:hover{background:#2222}.counter{font-size:10px;white-space:nowrap;color:var(--secondary)}.mobile-label{display:none}
-dialog{border:0;color:var(--ink);background:#eeeae0;padding:0;max-width:calc(100% - 34px);max-height:calc(100svh - 34px);overflow:auto;box-shadow:0 24px 100px #10151033}dialog::backdrop{background:#282a2470;backdrop-filter:blur(6px)}.detail{width:min(1140px,calc(100vw - 42px))}.dialog-head{display:flex;justify-content:space-between;align-items:baseline;padding:18px 24px;border-bottom:1px solid #b5b3a5;font-size:11px}.close{font:26px/1 Arial,sans-serif;padding:0 7px;background:transparent}.close:hover{color:#777}.detail-grid{display:grid;grid-template-columns:1.45fr 1fr;gap:35px;padding:24px}.detail-picture{position:relative;aspect-ratio:1.39;overflow:hidden;background:var(--surface);container-type:inline-size}.detail-picture .artwork{position:absolute}.detail-copy{padding:9px 10px 0 0;align-self:center}.detail-copy h2,.panel-content h2{font:900 clamp(45px,7vw,100px)/.8 var(--display);letter-spacing:-.035em;margin:15px 0 22px}.detail-copy p,.panel-content p{font:400 16px/1.55 Arial,Helvetica,sans-serif;max-width:43ch;margin:0 0 24px}.detail-type{font-size:11px;color:var(--secondary)}.text-link{padding:0 0 4px;display:inline-block;border-bottom:1px solid currentColor;text-align:left}.text-link:hover{border-bottom-color:transparent}.photo-credit{display:block;color:var(--secondary);font-size:10px;margin-top:25px}.photo-credit:hover{text-decoration:underline}.panel{width:min(630px,calc(100vw - 35px))}.panel-content{padding:24px 30px 36px}.panel-content h2{font-size:clamp(52px,9vw,100px)}.service-list{list-style:none;padding:0;margin:30px 0;border-top:1px solid var(--rule)}.service-list li{display:flex;justify-content:space-between;gap:15px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--rule)}.service-list span{font-size:11px;color:var(--secondary);text-align:right}.contact-address{display:block;font:900 clamp(27px,6.1vw,48px)/1 var(--display);letter-spacing:-.015em;margin:25px 0;width:fit-content;border-bottom:2px solid currentColor;padding-bottom:3px}.contact-address:hover{opacity:.6}
-@media(min-width:1250px){.workspace{height:100svh;max-height:1200px;min-height:680px}.stage{min-height:0}.print{width:min(82%,calc((100svh - 210px)*1.39))}.register{padding-right:clamp(5px,1vw,18px)}}
-@media(max-width:1249px) and (min-width:761px){.workspace{min-height:100svh;grid-template-rows:auto 1fr auto}.stage{min-height:clamp(430px,65vh,680px)}.print{width:84%}.index-button{grid-template-columns:24px 1fr 15px;gap:4px}.register-intro{font-size:11px}.workshop-links{gap:16px}.foot-inner{gap:10px}.project-caption{display:block}.project-caption span{display:block;font-size:10px}.arrow-controls{gap:3px}.direction{padding:4px 5px;min-width:30px}}
-@media(max-width:760px),(max-width:1000px) and (orientation:portrait){:root{--edge:20px}.workspace{min-height:100svh;padding-top:18px;padding-bottom:max(18px,env(safe-area-inset-bottom));display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto auto;gap:0}.masthead{grid-column:1;grid-row:1;padding-bottom:0}.brand{font-size:78px}.brand sup{font-size:10px}.masthead-note{font-size:10px;line-height:1.45;padding-top:1px}.stage{grid-column:1;grid-row:2;min-height:clamp(355px,55vh,580px);margin:0 -10px;overflow:hidden}.planes{--shift:15px}.print{width:86%;aspect-ratio:.90;left:44%;top:53%;box-shadow:0 1px 3px #1112,0 15px 22px -16px #1115}.print[data-depth="1"]{--angle:5deg;--move-x:calc(var(--shift)*1.1);--move-y:calc(var(--shift)*-.55)}.print[data-depth="2"]{--angle:8.5deg;--move-x:calc(var(--shift)*1.75);--move-y:calc(var(--shift)*-1.0)}.print[data-depth="3"]{--angle:11deg;--move-x:calc(var(--shift)*2);--move-y:calc(var(--shift)*-1.2)}.print[data-depth="4"]{--angle:13deg;--move-x:calc(var(--shift)*2.2);--move-y:calc(var(--shift)*-1.4)}.artwork .label,.artwork .fine{font-size:clamp(8px,2.4cqw,13px)}.stage-hint{display:none}.getij .block-title{font-size:30cqw}.detail-picture{aspect-ratio:.90}.register{grid-column:1;grid-row:3;padding:0 0 0;align-self:end}.register-intro{display:none}.register-list{display:flex;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);overflow:auto;scrollbar-width:none;gap:0;padding:0}.register-list::-webkit-scrollbar{display:none}.register-list li{border:0;flex:1;min-width:0}.index-button{min-height:51px;display:flex;flex-direction:column;gap:4px;padding:9px 4px 8px 0;justify-content:center;align-items:flex-start;position:relative}.index-button .name{font-size:14px;letter-spacing:-.04em}.index-button .indicator{display:none}.index-button[aria-current=true]:after{content:"";position:absolute;left:0;bottom:0;width:21px;height:2px;background:var(--ink)}.workshop-links{margin-top:15px;gap:18px;font-size:11px}.workshop-links .contact-link{margin-left:0}.foot{grid-column:1;grid-row:4;border-top:0;padding-top:15px;display:block}.legal{display:none}.foot-inner{gap:10px;flex-wrap:wrap;border-top:1px solid var(--rule);padding-top:11px}.project-caption{flex:1;display:block;line-height:1.3;font-size:10px}.project-caption strong{display:block;font-size:11px}.project-caption span{display:block;margin-top:4px;font-size:10px}.open-link{font-size:10px;align-self:center;padding:5px 0}.arrow-controls{gap:0}.direction{font-size:20px;padding:2px 5px;min-width:30px;min-height:34px}.counter{display:none}.mobile-label{display:block;font-size:10px;color:var(--secondary);text-align:right;margin-left:auto}.detail-grid{grid-template-columns:1fr;gap:22px;padding:15px}.detail-copy{padding:0 5px 10px}.detail-copy h2{font-size:54px}.dialog-head{padding:14px 18px}.panel-content{padding:25px 20px 30px}}
-@media(min-width:601px) and (max-width:1000px) and (orientation:portrait){.print{width:min(78%,calc((100svh - 345px)*.9));left:46%;top:50%}.stage{min-height:clamp(500px,60vh,820px)}.brand{font-size:100px}.index-button .name{font-size:17px}}
-@media(max-width:390px){:root{--edge:15px}.brand{font-size:clamp(65px,18.5vw,73px)}.masthead-note{font-size:9px}.index-button .name{font-size:clamp(12px,3.55vw,14px)}.stage{min-height:345px}.foot-inner{gap:7px}.project-caption span{font-size:9px}.mobile-label{font-size:9px}.open-link{font-size:9px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff1cd">
+<meta name="robots" content="noindex">
+<title>DRUB® — Webdesign uit Katwijk aan Zee</title>
+<link rel="preload" href="assets/wind.webp" as="image">
+<link rel="stylesheet" href="smoel.css">
+<script src="smoel.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#werk">Ga naar de ontwerpcollectie</a>
-<main class="workspace" id="home">
-<header class="masthead">
-  <h1 class="brand-heading"><a class="brand" href="#home" aria-label="DRUB, bureau voor webdesign — terug naar het begin">DRUB<sup>®</sup></a></h1>
-  <div class="masthead-note">Bureau voor webdesign<span>Katwijk aan Zee, NL</span></div>
-</header>
-<aside class="register" aria-label="Ontwerpregister">
-  <p class="register-intro"><strong>Ontwerpstudies</strong><br>Vrije webdesignconcepten.</p>
-  <ol class="register-list">
-    <li><button type="button" class="index-button" data-select="getij" aria-current="true"><span class="n">01</span><span class="name">Getij</span><span class="indicator" aria-hidden="true">→</span></button></li>
-    <li><button type="button" class="index-button" data-select="kader"><span class="n">02</span><span class="name">Kader</span><span class="indicator" aria-hidden="true">→</span></button></li>
-    <li><button type="button" class="index-button" data-select="vorm"><span class="n">03</span><span class="name">Vorm</span><span class="indicator" aria-hidden="true">→</span></button></li>
-    <li><button type="button" class="index-button" data-select="mono"><span class="n">04</span><span class="name">Mono</span><span class="indicator" aria-hidden="true">→</span></button></li>
-    <li><button type="button" class="index-button" data-select="prisma"><span class="n">05</span><span class="name">Prisma</span><span class="indicator" aria-hidden="true">→</span></button></li>
-  </ol>
-  <div class="workshop-links"><button type="button" data-panel="studio">Over DRUB</button><button type="button" class="contact-link" data-panel="contact">Contact ↗</button><span class="mobile-label">Ontwerpstudies</span></div>
-</aside>
-<section class="stage" id="werk" aria-label="Ontwerpcollectie, blader met de pijltjestoetsen of swipe">
-  <div class="planes" id="planes">
-    <button class="print" type="button" data-key="getij" data-depth="0" aria-label="Open Getij">
-      <span class="artwork getij">
-        <span class="photo"><img src="assets/getij.webp" alt="" fetchpriority="high"></span>
-        <span class="label">GETIJ®<br>Leven aan<br>de kust.</span>
-        <span class="block-title">GETIJ.</span>
-        <span class="fine">Een collectie voor buiten.</span>
-      </span>
-    </button>
-    <button class="print" type="button" data-key="kader" data-depth="1" tabindex="-1" aria-label="Blader naar Kader">
-      <span class="artwork kader">
-        <span class="photo"><img src="assets/kader.webp" alt=""></span>
-        <span class="block-title">KADER</span>
-        <span class="fine">Bureau voor<br>architectuur.</span>
-        <span class="ruler"></span><span class="label">Ruimte.<br>Materiaal.<br>Licht.</span>
-      </span>
-    </button>
-    <button class="print" type="button" data-key="vorm" data-depth="2" tabindex="-1" aria-label="Blader naar Vorm">
-      <span class="artwork vorm">
-        <span class="photo"><img src="assets/vorm.webp" alt=""></span>
-        <span class="label"><span>VORM®</span><span>Objecten & vormgeving</span></span>
-        <span class="block-title">vorm.</span><span class="fine">Textuur.<br>Vorm.<br>Materie.</span>
-      </span>
-    </button>
-    <button class="print" type="button" data-key="mono" data-depth="3" tabindex="-1" aria-label="Blader naar Mono">
-      <span class="artwork mono">
-        <span class="photo"><img src="assets/mono.webp" alt=""></span>
-        <span class="block-title">MONO</span>
-        <span class="ruler"></span><span class="fine">Een onafhankelijke blik op kleding en identiteit.</span>
-        <span class="label">Editorial<br>Collectie 01</span>
-      </span>
-    </button>
-    <button class="print" type="button" data-key="prisma" data-depth="4" tabindex="-1" aria-label="Blader naar Prisma">
-      <span class="artwork prisma">
-        <span class="photo"><img src="assets/prisma.webp" alt=""></span>
-        <span class="fine">PRISMA® — Ruimtelijke vormgeving</span>
-        <span class="block-title">PRISMA</span>
-        <span class="label">Perspectief<br>en constructie.</span>
-      </span>
-    </button>
-  </div>
-  <span class="stage-hint">Scroll om te bladeren</span>
-</section>
-<footer class="foot">
-  <span class="legal">© DRUB® 2027 · Eigen conceptstudies</span>
-  <div class="foot-inner">
-    <div class="project-caption" id="current-meta" aria-live="polite" aria-atomic="true"><strong id="project-name">Getij</strong><span id="project-type">Lifestyle / webdesign</span></div>
-    <button class="open-link" type="button" id="open-work">Bekijk ontwerp ↗</button>
-    <div class="arrow-controls"><button class="direction" id="prev" type="button" aria-label="Vorige ontwerpstudie">←</button><span class="counter" id="counter">01 / 05</span><button class="direction" id="next" type="button" aria-label="Volgende ontwerpstudie">→</button></div>
-  </div>
-</footer>
-</main>
-<dialog id="detail" class="detail" aria-labelledby="detail-title">
-  <div class="dialog-head"><span>DRUB® / Ontwerpstudie</span><button type="button" class="close" data-close aria-label="Sluiten">×</button></div>
-  <div class="detail-grid"><div class="detail-picture" id="detail-picture"></div><div class="detail-copy">
-    <span class="detail-type" id="detail-type"></span><h2 id="detail-title"></h2><p id="detail-text"></p>
-    <button class="text-link" type="button" data-panel="contact">Bespreek jouw website ↗</button>
-    <a class="photo-credit" id="photo-credit" href="#" rel="noopener noreferrer" target="_blank">Fotografie: Unsplash ↗</a>
-  </div></div>
+<main class="smoel">
+<header><a class="brand" href="./" aria-label="DRUB home">DRUB<sup>®</sup></a>
+<nav aria-label="Hoofdnavigatie"><a href="studies.html">Projecten</a><button data-panel="rates">Tarieven</button><button data-panel="about">Over DRUB</button><button data-panel="contact">Contact <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button></nav>
+<button class="menu" data-panel="menu">Menu +</button></header>
+<div class="print">
+<div class="portrait" aria-hidden="true"><img src="assets/wind.webp" fetchpriority="high" alt=""></div>
+<h1 aria-label="Geef je bedrijf online smoel."><span class="sr">Geef je bedrijf online smoel.</span><span class="topline"><svg class="word" viewBox="0 0 341.75 182" preserveAspectRatio="none" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path transform="translate(0 0)" d="M66 70H37V37Q37 30 33 30T29 37V145Q29 152 33 152T37 145V104H32V79H66V180H50L47 171Q42 182 27 182Q0 182 0 143V40Q0 0 33 0T66 40Z"/><path transform="translate(68.55 0)" d="M58 121H26V150Q26 157 29 157T32 150V128H58V148Q58 182 29 182T0 148V68Q0 34 29 34T58 68ZM26 96H32V65Q32 59 29 59T26 65Z"/><path transform="translate(129.1 0)" d="M58 121H26V150Q26 157 29 157T32 150V128H58V148Q58 182 29 182T0 148V68Q0 34 29 34T58 68ZM26 96H32V65Q32 59 29 59T26 65Z"/><path transform="translate(189.64999999999998 0)" d="M6 180V61H0V36H6V27Q6 1 31 1H40V26H37Q32 26 32 32V36H40V61H32V180Z"/><path transform="translate(255.2 0)" d="M0 36H26V170Q26 198 0 198H-6V176Q0 176 0 169ZM0 13Q0 1 13 1T26 13V18Q26 30 13 30T0 18Z"/><path transform="translate(283.75 0)" d="M58 121H26V150Q26 157 29 157T32 150V128H58V148Q58 182 29 182T0 148V68Q0 34 29 34T58 68ZM26 96H32V65Q32 59 29 59T26 65Z"/></svg><svg class="word" viewBox="0 0 323.3 182" preserveAspectRatio="none" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path transform="translate(0 0)" d="M0 2H26V43Q31 34 41 34Q58 34 58 61V154Q58 182 41 182Q30 182 25 171V180H0ZM26 67V149Q26 155 29 155T32 149V67Q32 61 29 61T26 67Z"/><path transform="translate(60.55 0)" d="M58 121H26V150Q26 157 29 157T32 150V128H58V148Q58 182 29 182T0 148V68Q0 34 29 34T58 68ZM26 96H32V65Q32 59 29 59T26 65Z"/><path transform="translate(121.1 0) translate(58 0) scale(-1 1)" d="M0 2H26V43Q31 34 41 34Q58 34 58 61V154Q58 182 41 182Q30 182 25 171V180H0ZM26 67V149Q26 155 29 155T32 149V67Q32 61 29 61T26 67Z"/><path transform="translate(181.64999999999998 0)" d="M0 36H26V53Q29 34 42 34V78Q26 76 26 94V180H0Z"/><path transform="translate(226.2 0)" d="M0 36H26V180H0ZM0 13Q0 1 13 1T26 13V18Q26 30 13 30T0 18Z"/><path transform="translate(254.75 0)" d="M0 36H26V170Q26 198 0 198H-6V176Q0 176 0 169ZM0 13Q0 1 13 1T26 13V18Q26 30 13 30T0 18Z"/><path transform="translate(283.3 0)" d="M6 180V61H0V36H6V27Q6 1 31 1H40V26H37Q32 26 32 32V36H40V61H32V180Z"/></svg></span><span class="lower"><svg class="word" viewBox="0 0 650.05 182" preserveAspectRatio="none" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path transform="translate(0 0)" d="M0 68Q0 34 29 34T58 68V148Q58 182 29 182T0 148ZM26 66V150Q26 156 29 156T32 150V66Q32 60 29 60T26 66Z"/><path transform="translate(60.55 0)" d="M0 36H25V46Q31 34 42 34Q58 34 58 59V180H32V68Q32 62 29 62T26 68V180H0Z"/><path transform="translate(121.1 0)" d="M0 2H26V180H0Z"/><path transform="translate(149.65 0)" d="M0 36H26V180H0ZM0 13Q0 1 13 1T26 13V18Q26 30 13 30T0 18Z"/><path transform="translate(178.20000000000002 0)" d="M0 36H25V46Q31 34 42 34Q58 34 58 59V180H32V68Q32 62 29 62T26 68V180H0Z"/><path transform="translate(238.75 0)" d="M58 121H26V150Q26 157 29 157T32 150V128H58V148Q58 182 29 182T0 148V68Q0 34 29 34T58 68ZM26 96H32V65Q32 59 29 59T26 65Z"/><path transform="translate(322.3 0)" d="M0 125H25V150Q25 157 28 157T31 150V137C31 120 0 115 0 87V66Q0 34 28 34T56 66V85H31V65Q31 59 28 59T25 65V76C25 93 56 94 56 128V149Q56 182 28 182T0 149Z"/><path transform="translate(380.85 0)" d="M0 36H25V46Q31 34 42 34Q53 34 57 47Q62 34 74 34Q90 34 90 59V180H64V68Q64 62 61 62T58 68V180H32V68Q32 62 29 62T26 68V180H0Z"/><path transform="translate(473.40000000000003 0)" d="M0 68Q0 34 29 34T58 68V148Q58 182 29 182T0 148ZM26 66V150Q26 156 29 156T32 150V66Q32 60 29 60T26 66Z"/><path transform="translate(533.95 0)" d="M58 121H26V150Q26 157 29 157T32 150V128H58V148Q58 182 29 182T0 148V68Q0 34 29 34T58 68ZM26 96H32V65Q32 59 29 59T26 65Z"/><path transform="translate(594.5 0)" d="M0 2H26V180H0Z"/><path transform="translate(623.05 0)" d="M0 166Q0 150 13.5 150T27 166Q27 182 13.5 182T0 166Z"/></svg></span></h1>
+<div class="tuft" aria-hidden="true"></div>
+</div>
+<footer><p>Webdesign en websitebouw<br>Katwijk aan Zee</p>
+<button data-panel="brief">Gratis concept aanvragen <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button><span>Binnen drie dagen.</span></footer>
+<dialog aria-labelledby="dialog-title">
+<div class="bar"><span>DRUB®</span><button aria-label="Sluiten" autofocus>Sluiten ×</button></div>
+<div class="sheet"></div>
 </dialog>
-<dialog id="studio" class="panel" aria-labelledby="studio-title">
-  <div class="dialog-head"><span>DRUB® / Studio</span><button type="button" class="close" data-close aria-label="Sluiten">×</button></div>
-  <div class="panel-content"><span class="detail-type">Bjorn Drube · Katwijk aan Zee</span><h2 id="studio-title">DRUB.</h2><p>Ik ontwerp en bouw websites voor ondernemers die iets eigens willen neerzetten. Geen vast sjabloon, maar een ontwerp dat ontstaat vanuit je bedrijf, je verhaal en je publiek.</p><p>De studies in dit register zijn vrije concepten. Ze laten zien hoe fotografie, typografie en interactie samen een digitale identiteit vormen.</p><ul class="service-list"><li>Webdesign<span>Identiteit & richting</span></li><li>Websitebouw<span>Responsive ontwikkeling</span></li><li>Onderhoud<span>Na de lancering</span></li></ul><button class="text-link" type="button" data-panel="contact">Kennismaken ↗</button></div>
-</dialog>
-<dialog id="contact" class="panel" aria-labelledby="contact-title">
-  <div class="dialog-head"><span>DRUB® / Contact</span><button type="button" class="close" data-close aria-label="Sluiten">×</button></div>
-  <div class="panel-content"><h2 id="contact-title">Een idee?</h2><p>Vertel mij wat je doet en wat je online wilt bereiken. Dan kijken we samen wat er mogelijk is.</p><a class="contact-address" href="mailto:info@drub.nl?subject=Websiteproject">info@drub.nl ↗</a><a class="text-link" href="https://www.instagram.com/drub.nl/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
-</dialog>
-<noscript><p style="padding:20px">Schakel JavaScript in om de ontwerpstudies te bekijken. Je kunt ons bereiken via <a href="mailto:info@drub.nl">info@drub.nl</a>.</p></noscript>
-<script>
-'use strict';
-const collection=[
-{key:'getij',name:'Getij',type:'Lifestyle / webdesign',surface:'#e9e7df',description:'Een digitale etalage voor een kustmerk. Het beeld van de zee bepaalt het ritme. Een felle, verticale woordmarkering contrasteert met het organische patroon in het water. Het ontwerp onderzoekt hoe één sterke compositie onmiddellijk herkenning kan oproepen.',photo:'https://unsplash.com/photos/an-aerial-view-of-a-wave-breaking-on-a-beach-r_FNlKOxxos'},
-{key:'kader',name:'Kader',type:'Architectuur / webdesign',surface:'#e2e4d9',description:'Een websiteconcept voor een architectenbureau. Het fotografische vlak en het typografische vlak zijn bewust ongelijk verdeeld. De ruimtelijkheid van de architectuur wordt voortgezet in het digitale ontwerp.',photo:'https://unsplash.com/photos/white-concrete-staircase-with-black-wooden-door-gx1kMsuonSU'},
-{key:'vorm',name:'Vorm',type:'Objecten / webdesign',surface:'#ede0d9',description:'Een studie naar materiaal, tactiliteit en vorm. De gelaagde textuur neemt de plaats in van traditionele decoratie. Het beeld en de lettervorm vertellen samen het verhaal van een onafhankelijk ontwerpmerk.',photo:'https://unsplash.com/photos/red-textile-with-black-shadow-wFgEAQck6mw'},
-{key:'mono',name:'Mono',type:'Editorial / webdesign',surface:'#e5e5e1',description:'Een digitaal editorial voor mode en portretten. Door het beeld op zichzelf te laten staan en de tekst te beperken, ontstaat een compositie met een eigen spanning — als een spread uit een tijdschrift.',photo:'https://unsplash.com/photos/a-black-and-white-photo-of-a-woman-in-a-suit-zItPRT1Q4jc'},
-{key:'prisma',name:'Prisma',type:'Ruimtelijk ontwerp / webdesign',surface:'#dde4ea',description:'Een visuele richting voor een ruimtelijk ontwerpbureau. De geometrie van de fotografie bepaalt het raster en de verhouding tussen beeld en typografie. Het krachtige blauw trekt de compositie bij elkaar.',photo:'https://unsplash.com/photos/blue-and-white-glass-building-OfMMPQWwhW8'}
-];
-const root=document.documentElement,stage=document.getElementById('werk'),prints=[...document.querySelectorAll('.print')],indexButtons=[...document.querySelectorAll('.index-button')],detail=document.getElementById('detail'),panels=[...document.querySelectorAll('dialog')],reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-let selected=0, busy=false, touchStart=null, ignoreClick=false, wheelDelta=0, lastWheel=0, lastFocused=null;
-const number=n=>String(n).padStart(2,'0');
-function render(){
-  const item=collection[selected];
-  root.style.setProperty('--surface',item.surface);
-  document.querySelector('meta[name="theme-color"]').setAttribute('content',item.surface);
-  prints.forEach((card,i)=>{
-    const depth=(i-selected+collection.length)%collection.length;
-    card.dataset.depth=String(depth);
-    card.tabIndex=depth===0?0:-1;
-    card.setAttribute('aria-label',(depth===0?'Open ':'Blader naar ')+collection[i].name);
-    if(depth>0)card.setAttribute('aria-hidden','true');else card.removeAttribute('aria-hidden');
-  });
-  indexButtons.forEach((button,i)=>{if(i===selected)button.setAttribute('aria-current','true');else button.removeAttribute('aria-current');});
-  document.getElementById('project-name').textContent=item.name;
-  document.getElementById('project-type').textContent=item.type;
-  document.getElementById('counter').textContent=number(selected+1)+' / '+number(collection.length);
-}
-function choose(next,animate=false){
-  if(next===selected||busy)return;
-  if(!animate||reduced.matches){selected=next;render();return;}
-  busy=true;
-  const leaving=prints[selected];
-  leaving.classList.add('is-leaving');
-  window.setTimeout(()=>{
-    selected=next;render();
-    leaving.classList.remove('is-leaving');
-    window.setTimeout(()=>{busy=false;},230);
-  },300);
-}
-function step(n){choose((selected+n+collection.length)%collection.length,n>0);}
-function showPanel(id){
-  const existing=panels.find(p=>p.open);
-  if(!existing)lastFocused=document.activeElement;
-  if(existing&&existing.id!==id)existing.close();
-  const panel=document.getElementById(id);
-  if(!panel.open)panel.showModal();
-}
-function openWork(){
-  const item=collection[selected],art=prints[selected].querySelector('.artwork').cloneNode(true);
-  document.getElementById('detail-picture').replaceChildren(art);
-  document.getElementById('detail-title').textContent=item.name;
-  document.getElementById('detail-type').textContent=item.type+' · Vrij concept';
-  document.getElementById('detail-text').textContent=item.description;
-  document.getElementById('photo-credit').href=item.photo;
-  showPanel('detail');
-}
-indexButtons.forEach((button,i)=>button.addEventListener('click',()=>choose(i)));
-prints.forEach((card,i)=>card.addEventListener('click',()=>{
-  if(ignoreClick||busy)return;
-  if(i===selected)openWork();else choose(i,true);
-}));
-document.querySelector('.brand').addEventListener('click',e=>{e.preventDefault();choose(0);});
-document.getElementById('prev').addEventListener('click',()=>step(-1));
-document.getElementById('next').addEventListener('click',()=>step(1));
-document.getElementById('open-work').addEventListener('click',openWork);
-document.querySelectorAll('[data-panel]').forEach(button=>button.addEventListener('click',()=>showPanel(button.dataset.panel)));
-document.querySelectorAll('[data-close]').forEach(button=>button.addEventListener('click',()=>button.closest('dialog').close()));
-panels.forEach(panel=>{
-  panel.addEventListener('click',e=>{if(e.target!==panel)return;const r=panel.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)panel.close();});
-  panel.addEventListener('close',()=>{setTimeout(()=>{if(!panels.some(p=>p.open))lastFocused?.focus({preventScroll:true});},0);});
-});
-stage.addEventListener('wheel',e=>{
-  if(e.ctrlKey||panels.some(p=>p.open))return;
-  const amount=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;
-  if(Math.abs(amount)<2)return;
-  if(document.documentElement.scrollHeight>innerHeight+8&&window.innerWidth<761&&Math.abs(e.deltaY)>Math.abs(e.deltaX))return;
-  e.preventDefault();
-  const now=performance.now();
-  if(now-lastWheel>160)wheelDelta=0;
-  lastWheel=now;
-  if(busy){wheelDelta=0;return;}
-  wheelDelta+=amount*(e.deltaMode===1?17:e.deltaMode===2?500:1);
-  if(Math.abs(wheelDelta)>=35){step(wheelDelta>0?1:-1);wheelDelta=0;}
-},{passive:false});
-stage.addEventListener('pointerdown',e=>{if(e.button!==0&&e.pointerType==='mouse')return;touchStart={x:e.clientX,y:e.clientY};ignoreClick=false;});
-stage.addEventListener('pointerup',e=>{
-  if(!touchStart)return;
-  const dx=e.clientX-touchStart.x,dy=e.clientY-touchStart.y;touchStart=null;
-  if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){ignoreClick=true;step(dx<0?1:-1);setTimeout(()=>{ignoreClick=false;},450);}
-});
-stage.addEventListener('pointercancel',()=>{touchStart=null;});
-document.addEventListener('keydown',e=>{
-  if(panels.some(p=>p.open)||e.altKey||e.ctrlKey||e.metaKey)return;
-  if(e.key==='ArrowRight'||e.key==='ArrowLeft'||e.key==='ArrowUp'||e.key==='ArrowDown'){
-    if(e.target.closest('.register')&&(e.key==='ArrowUp'||e.key==='ArrowDown')){
-      e.preventDefault();const n=(selected+(e.key==='ArrowDown'?1:-1)+collection.length)%collection.length;choose(n);indexButtons[n].focus();return;
-    }
-    if(e.key==='ArrowRight'||e.key==='ArrowLeft'||e.target.closest('.stage')){
-      e.preventDefault();choose((selected+(e.key==='ArrowRight'||e.key==='ArrowDown'?1:-1)+collection.length)%collection.length);
-      if(e.target.closest('.stage'))prints[selected].focus({preventScroll:true});
-    }
-  }
-});
-render();
-</script>
-</body>
-</html>
+<template id="about"><h2>Over DRUB</h2><p>Ik ben Bjorn Drube. Vanuit Katwijk aan Zee ontwerp en bouw ik websites voor ondernemers.</p><p>Een architect wil ruimte laten zien. Een kledingmerk wil laten voelen hoe een stof valt. In mijn vijf ontwerpstudies zie je hoe ik daar met beeld, letters en beweging een eigen website van maak.</p><a class="link" href="mailto:info@drub.nl">info@drub.nl <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></a></template>
+<template id="rates"><h2>Tarieven</h2><p>Kies hoe je de bouw van je website betaalt.</p><h3>In één keer</h3><p>€899 bij oplevering, plus €39 per maand voor hosting en onderhoud.</p><h3>Maandelijks</h3><p>12 maanden €79 per maand vanaf de livegang. Daarna €39 per maand.</p><small>Exclusief btw. Inclusief maximaal vijf pagina’s en 30 minuten aanpassingen per maand.</small><a class="link" href="https://drub.nl/tarieven.html">Alle voorwaarden op DRUB.nl <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></a></template>
+<template id="brief"><h2>Gratis concept aanvragen</h2><p>Vertel me over je bedrijf. Binnen drie dagen ontvang je een persoonlijke link naar je conceptwebsite.</p>
+<form><label>Bedrijfsnaam of project<input name="project" autocomplete="organization" required maxlength="90"></label>
+<label>Je e-mailadres<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+<label>Wat wil je met je website bereiken?<textarea name="idea" rows="3" required maxlength="600"></textarea></label>
+<button class="primary">Open e-mailapp <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button>
+<small>Verstuur je aanvraag in je e-mailapp. Je kunt ook direct mailen naar <a href="mailto:info@drub.nl">info@drub.nl</a>.</small></form></template>
+
+<template id="contact"><h2>Contact</h2><p>Ik ben Bjorn. Vertel me waar je aan werkt of stuur me een voorbeeld van een website die je aanspreekt.</p><a class="link" href="mailto:info@drub.nl">info@drub.nl <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></a><a class="link" href="https://www.instagram.com/drub.nl/">Instagram <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></a><button data-panel="brief">Gratis concept aanvragen <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button></template>
+<template id="menu"><h2>Menu</h2><a href="studies.html">Projecten</a><button data-panel="rates">Tarieven</button><button data-panel="about">Over DRUB</button><button data-panel="contact">Contact <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></button></template>
+<noscript><a href="studies.html">Projecten</a> · <a href="mailto:info@drub.nl">info@drub.nl</a></noscript>
+</main></body></html>
